@@ -32,7 +32,7 @@ def get_advice_from_server(data):
 @bot.message_handler(commands=['start'])
 def start(message):
     markup = InlineKeyboardMarkup()
-    web_app = WebAppInfo(url="https://pokerbot.cyou/?v=31")
+    web_app = WebAppInfo(url="https://pokerbot.cyou/?v=32")
     markup.add(InlineKeyboardButton("🎴 Открыть покер", web_app=web_app))
     bot.send_message(message.chat.id, "Привет! Нажми на кнопку для веб-версии или введи данные вручную:", reply_markup=markup)
 
