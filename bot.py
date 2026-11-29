@@ -14,7 +14,7 @@ BOT_TOKEN = "9058528898:AAGEWivjXOBfFA_Uvx3-Kf4EtvwlxtiGwwU"
 bot = telebot.TeleBot(BOT_TOKEN)
 
 # Адрес нашего локального сервера GTOpen
-SERVER_URL = "http://127.0.0.1:3737/api/advice" 
+SERVER_URL = "http://127.0.0.1:8091/api/advice"
 
 def get_advice_from_server(data):
     try:
